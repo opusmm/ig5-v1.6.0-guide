@@ -13,6 +13,14 @@
 
 ## 正文
 
+
+## 安装包下载
+
+- [IG5 v1.6.0（适配 DSH 0.4.0.rc.2，O站附件）](https://github.com/opusmm/ig5-v1.6.0-guide/releases/tag/v1.6.0) — `IG5-1.6.0-dsh0.4.0-rc.2.zip`，421.06 MiB
+- [IG5 v1.7.0（上游最新版）](https://github.com/opusmm/ig5-v1.6.0-guide/releases/tag/v1.7.0) — `IG5-1.7.0-Windows-x64-portable.zip`，414.75 MiB
+
+---
+
 ## 目录
 
 - [一、DSH 一键安装与 10 标签工作台速览](#一dsh-一键安装与-10-标签工作台速览)
